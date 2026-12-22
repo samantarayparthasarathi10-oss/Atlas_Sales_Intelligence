@@ -1,0 +1,85 @@
+sale_id,date,product,category,region,quantity,unit_price,revenue
+S-001,2026-08-02,USB Hub,Computer Accessories,North,2,1100,2200
+S-002,2026-08-04,USB Hub,Computer Accessories,North,2,1100,2200
+S-003,2026-08-04,Wireless Mouse,Computer Accessories,East,4,650,2600
+S-004,2026-08-06,Bluetooth Keyboard,Computer Accessories,East,1,1550,1550
+S-005,2026-08-07,Wireless Mouse,Computer Accessories,East,2,650,1300
+S-007,2026-08-07,LED Desk Lamp,Desk & Office,North,2,900,1800
+S-006,2026-08-08,USB-C Cable,Computer Accessories,West,1,250,250
+S-008,2026-08-08,LED Desk Lamp,Desk & Office,North,4,900,3600
+S-009,2026-08-10,Wireless Mouse,Computer Accessories,South,2,650,1300
+S-010,2026-08-10,USB-C Cable,Computer Accessories,South,5,250,1250
+S-011,2026-08-13,LED Desk Lamp,Desk & Office,East,4,900,3600
+S-012,2026-08-13,USB Hub,Computer Accessories,West,2,1100,2200
+S-013,2026-08-16,Wireless Mouse,Computer Accessories,South,5,650,3250
+S-014,2026-08-16,Bluetooth Keyboard,Computer Accessories,North,4,1550,6200
+S-015,2026-08-17,Laptop Stand,Desk & Office,South,1,1200,1200
+S-016,2026-08-17,USB Hub,Computer Accessories,East,4,1100,4400
+S-017,2026-08-18,Wireless Mouse,Computer Accessories,West,3,650,1950
+S-018,2026-08-20,USB Hub,Computer Accessories,North,2,1100,2200
+S-019,2026-08-22,USB-C Cable,Computer Accessories,East,2,250,500
+S-020,2026-08-23,Laptop Stand,Desk & Office,East,2,1200,2400
+S-021,2026-08-23,Bluetooth Keyboard,Computer Accessories,East,4,1550,6200
+S-022,2026-08-25,Bluetooth Keyboard,Computer Accessories,North,2,1550,3100
+S-024,2026-08-26,USB-C Cable,Computer Accessories,South,4,250,1000
+S-023,2026-08-27,Wireless Mouse,Computer Accessories,East,2,650,1300
+S-025,2026-08-27,Laptop Stand,Desk & Office,West,5,1200,6000
+S-026,2026-08-30,LED Desk Lamp,Desk & Office,South,4,900,3600
+S-028,2026-08-30,Bluetooth Keyboard,Computer Accessories,North,1,1550,1550
+S-027,2026-08-31,Wireless Mouse,Computer Accessories,West,4,650,2600
+S-029,2026-09-01,LED Desk Lamp,Desk & Office,South,1,900,900
+S-030,2026-09-03,Bluetooth Keyboard,Computer Accessories,South,3,1550,4650
+S-031,2026-09-03,Wireless Mouse,Computer Accessories,South,2,650,1300
+S-032,2026-09-04,Bluetooth Keyboard,Computer Accessories,East,1,1550,1550
+S-033,2026-09-07,Laptop Stand,Desk & Office,South,3,1200,3600
+S-034,2026-09-08,Laptop Stand,Desk & Office,West,3,1200,3600
+S-035,2026-09-08,Laptop Stand,Desk & Office,West,5,1200,6000
+S-036,2026-09-08,USB Hub,Computer Accessories,East,2,1100,2200
+S-037,2026-09-09,Wireless Mouse,Computer Accessories,West,3,650,1950
+S-038,2026-09-10,Bluetooth Keyboard,Computer Accessories,East,3,1550,4650
+S-039,2026-09-13,USB-C Cable,Computer Accessories,North,3,250,750
+S-040,2026-09-14,LED Desk Lamp,Desk & Office,East,3,900,2700
+S-041,2026-09-15,Wireless Mouse,Computer Accessories,South,3,650,1950
+S-042,2026-09-15,USB-C Cable,Computer Accessories,East,4,250,1000
+S-043,2026-09-16,Bluetooth Keyboard,Computer Accessories,South,3,1550,4650
+S-045,2026-09-18,Wireless Mouse,Computer Accessories,West,3,650,1950
+S-044,2026-09-19,LED Desk Lamp,Desk & Office,South,3,900,2700
+S-046,2026-09-19,LED Desk Lamp,Desk & Office,South,3,900,2700
+S-047,2026-09-22,USB-C Cable,Computer Accessories,West,3,250,750
+S-048,2026-09-22,USB Hub,Computer Accessories,North,3,1100,3300
+S-049,2026-09-22,Bluetooth Keyboard,Computer Accessories,South,2,1550,3100
+S-050,2026-09-24,LED Desk Lamp,Desk & Office,East,1,900,900
+S-051,2026-09-24,LED Desk Lamp,Desk & Office,North,2,900,1800
+S-052,2026-09-25,Laptop Stand,Desk & Office,South,3,1200,3600
+S-053,2026-09-26,USB Hub,Computer Accessories,South,3,1100,3300
+S-054,2026-09-29,Bluetooth Keyboard,Computer Accessories,South,1,1550,1550
+S-056,2026-09-30,Bluetooth Keyboard,Computer Accessories,North,3,1550,4650
+S-055,2026-10-01,LED Desk Lamp,Desk & Office,South,4,900,3600
+S-057,2026-10-02,USB Hub,Computer Accessories,South,2,1100,2200
+S-058,2026-10-04,USB Hub,Computer Accessories,South,5,1100,5500
+S-059,2026-10-05,USB-C Cable,Computer Accessories,North,1,250,250
+S-060,2026-10-06,LED Desk Lamp,Desk & Office,East,5,900,4500
+S-061,2026-10-07,USB Hub,Computer Accessories,East,2,1100,2200
+S-062,2026-10-08,Bluetooth Keyboard,Computer Accessories,East,3,1550,4650
+S-063,2026-10-09,LED Desk Lamp,Desk & Office,North,3,900,2700
+S-064,2026-10-11,Bluetooth Keyboard,Computer Accessories,East,1,1550,1550
+S-065,2026-10-11,Laptop Stand,Desk & Office,South,2,1200,2400
+S-066,2026-10-12,Laptop Stand,Desk & Office,North,2,1200,2400
+S-067,2026-10-12,LED Desk Lamp,Desk & Office,North,2,900,1800
+S-068,2026-10-13,USB Hub,Computer Accessories,West,3,1100,3300
+S-069,2026-10-14,Bluetooth Keyboard,Computer Accessories,West,2,1550,3100
+S-071,2026-10-16,LED Desk Lamp,Desk & Office,South,3,900,2700
+S-070,2026-10-17,LED Desk Lamp,Desk & Office,East,4,900,3600
+S-072,2026-10-18,LED Desk Lamp,Desk & Office,East,5,900,4500
+S-073,2026-10-20,USB Hub,Computer Accessories,North,1,1100,1100
+S-074,2026-10-20,Bluetooth Keyboard,Computer Accessories,West,4,1550,6200
+S-076,2026-10-22,Laptop Stand,Desk & Office,East,4,1200,4800
+S-075,2026-10-23,USB-C Cable,Computer Accessories,South,2,250,500
+S-078,2026-10-24,Wireless Mouse,Computer Accessories,South,3,650,1950
+S-077,2026-10-25,Wireless Mouse,Computer Accessories,East,5,650,3250
+S-079,2026-10-27,Wireless Mouse,Computer Accessories,West,3,650,1950
+S-080,2026-10-28,Wireless Mouse,Computer Accessories,South,3,650,1950
+S-081,2026-10-29,USB Hub,Computer Accessories,West,3,1100,3300
+S-082,2026-10-30,USB Hub,Computer Accessories,West,4,1100,4400
+S-084,2026-10-30,Wireless Mouse,Computer Accessories,West,3,650,1950
+S-083,2026-10-31,Wireless Mouse,Computer Accessories,North,3,650,1950
