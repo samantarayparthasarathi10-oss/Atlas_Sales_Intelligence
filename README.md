@@ -73,7 +73,7 @@ Invalid email, empty report, missing or invalid sales data, unreadable files, un
 
 ## Screenshots
 
-See the `screenshots/` folder (01 to 08).
+See the PNG files 01 to 08 in the repository root.
 
 ## Known Limitations
 
