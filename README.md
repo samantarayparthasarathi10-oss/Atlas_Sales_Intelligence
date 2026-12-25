@@ -4,7 +4,7 @@ An AI-powered sales assistant for Northstar Systems (fictional). It answers prod
 
 ## 15-Minute Video Explanation
 
-YOUR_VIDEO_LINK
+https://drive.google.com/file/d/1eR7Z4AxOIgqQT6gqIILnq6FGzE83R9xE/view?usp=sharing
 
 ## Business Problem
 
@@ -36,7 +36,7 @@ Python, pandas, Gradio, LangChain, Chroma, Google Gemini (see note below), n8n, 
 4. Copy `.env.example` to `.env` and fill in your own values (never commit `.env`):
    ```
    GEMINI_API_KEY=your_key
-   GEMINI_MODEL=gemini-3.8-flash
+   GEMINI_MODEL=gemini-helium
    N8N_WEBHOOK_URL=http://localhost:5678/webhook/atlas-sales-report
    ```
 5. Run the app: `python app.py`, then open http://127.0.0.1:7860
