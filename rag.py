@@ -42,9 +42,9 @@ def answer(store, question):
         "product document.' Do not guess.\n\n"
         f"Context:\n{context}\n\nQuestion: {question}\nAnswer:")
     llm = ChatGoogleGenerativeAI(
-        model=os.getenv("GEMINI_MODEL", "gemini-3.8-flash"),
-        google_api_key=os.getenv("GEMINI_API_KEY"), temperature=0)
-    content = llm.invoke(prompt).content
+        model=os.getenv("GEMINI_MODEL", "gemini-helium"),
+        google_api_key=os.getenv("GEMINI_API_KEY"),
+        timeout=60, max_retries=2)
     if isinstance(content, list):
         content = "".join(
             part.get("text", "") if isinstance(part, dict) else str(part)
